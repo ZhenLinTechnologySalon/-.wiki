@@ -11,5 +11,7 @@
 
 4. [跳表](https://github.com/ZhenLinTechnologySalon/-/wiki/redis%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E7%8E%B0--%E8%B7%B3%E8%A1%A8%EF%BC%88zskiplist%EF%BC%89)
 
+5. [整数集合](https://github.com/ZhenLinTechnologySalon/-/wiki/redis%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E7%8E%B0--%E6%95%B4%E6%95%B0%E9%9B%86%E5%90%88%EF%BC%88intset%EF%BC%89)
+
 ----
 
