@@ -5,7 +5,7 @@
 1. [简单动态字符串SDS](https://github.com/ZhenLinTechnologySalon/-/wiki/redis%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E7%8E%B0--%E7%AE%80%E5%8D%95%E5%8A%A8%E6%80%81%E5%AD%97%E7%AC%A6%E4%B8%B2)
 
 
-2.
+2.[链表](https://github.com/ZhenLinTechnologySalon/-/wiki/redis%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E7%8E%B0--%E9%93%BE%E8%A1%A8%EF%BC%88list%EF%BC%89)
 
 ----
 
