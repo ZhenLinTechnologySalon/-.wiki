@@ -17,5 +17,6 @@
 
 7. [对象](https://github.com/ZhenLinTechnologySalon/-/wiki/redis%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E7%8E%B0--%E5%AF%B9%E8%B1%A1)
 
+8. [Redis单机数据库](https://github.com/ZhenLinTechnologySalon/-/wiki/Redis%E5%8D%95%E6%9C%BA%E6%95%B0%E6%8D%AE%E5%BA%93)
 ----
 
