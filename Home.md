@@ -7,5 +7,7 @@
 
 2. [链表](https://github.com/ZhenLinTechnologySalon/-/wiki/redis%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E7%8E%B0--%E9%93%BE%E8%A1%A8%EF%BC%88list%EF%BC%89)
 
+3. [字典](https://github.com/ZhenLinTechnologySalon/-/wiki/redis%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E7%8E%B0--%E5%AD%97%E5%85%B8(set))
+
 ----
 
